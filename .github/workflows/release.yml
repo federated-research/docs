@@ -12,7 +12,7 @@ permissions:
 
 jobs:
   release:
-    uses: health-informatics-uon/workflows/.github/workflows/semantic-release.yml@1.8.1
+    uses: health-informatics-uon/workflows/.github/workflows/semantic-release.yml@1.9.1
     with:
       node-version: "24"
     secrets: inherit
